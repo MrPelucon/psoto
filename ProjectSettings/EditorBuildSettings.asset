@@ -4,5 +4,11 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Laberinto01.unity
+    guid: c3e4c12891be4cf298ab104000000001
+  - enabled: 1
+    path: Assets/Scenes/Laberinto02.unity
+    guid: c3e4c12891be4cf298ab104000000002
   m_configObjects: {}
